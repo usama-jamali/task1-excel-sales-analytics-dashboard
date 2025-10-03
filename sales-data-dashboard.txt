@@ -1,0 +1,6 @@
+Repository Name: sales-data-dashboard
+
+Description:
+This repository contains an Excel analytics project where raw sales data is cleaned, summarized, 
+and visualized using pivot tables and dashboards. The project highlights key business insights 
+such as category-wise sales, city-wise performance, and month-over-month growth trends.
